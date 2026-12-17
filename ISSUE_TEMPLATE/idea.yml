@@ -1,0 +1,21 @@
+name: Idea
+description: A feature for Beamstream, or something it should do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you would like to do
+      description: The task, in your own words, rather than the solution. "I copy the same address every day" says more than "add snippets".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How Beamstream could help
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I would like to work on this myself

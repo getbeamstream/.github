@@ -1,0 +1,40 @@
+name: Bug
+description: Something in Beamstream or an extension doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Press ⌘Space
+        2. Type …
+        3. …
+  - type: input
+    id: beamstream
+    attributes:
+      label: Beamstream version
+      description: In the menu bar icon's menu, or `brew info --cask beamstream`
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description:  › About This Mac
+      placeholder: "macOS 15.2, Apple Silicon"
+    validations:
+      required: true
+  - type: input
+    id: extension
+    attributes:
+      label: Extension, if it is about one
+      placeholder: "Spotify"

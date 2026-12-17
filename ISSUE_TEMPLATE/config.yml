@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Write an extension
+    url: https://github.com/getbeamstream/beamstream/blob/main/docs/extensions.md
+    about: The format, in a few minutes; any language works.
+  - name: Extension ideas waiting for someone
+    url: https://github.com/getbeamstream/extensions/blob/main/ROADMAP.md
+    about: Pick one and say so in an issue.
+  - name: Report a security problem
+    url: https://github.com/getbeamstream/beamstream/blob/main/SECURITY.md
+    about: Privately, not in a public issue.
